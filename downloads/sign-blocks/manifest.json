@@ -34108,7 +34108,7 @@
       "signUrl": "/signs/r6-1/",
       "recordUrl": "/signs/cad/#block-official-r6-1",
       "matchStatus": "From issued artwork",
-      "description": "One way sign",
+      "description": "One way regulatory sign",
       "aliasSignUrls": []
     },
     {
@@ -34198,7 +34198,7 @@
       "signUrl": "/signs/r6-1/#plan-r6-1l",
       "recordUrl": "/signs/cad/#block-mutcd-sheet-r6-1l-1097e",
       "matchStatus": "Plan variant",
-      "description": "Regulatory sign",
+      "description": "One way regulatory sign",
       "aliasSignUrls": [
         "/signs/r6-1/#plan-cal-r10-l",
         "/signs/r6-1/#plan-r6-1-l",
@@ -34292,7 +34292,7 @@
       "signUrl": "/signs/r6-1/#plan-r6-1r",
       "recordUrl": "/signs/cad/#block-mutcd-sheet-r6-1r-10991",
       "matchStatus": "Plan variant",
-      "description": "Regulatory sign",
+      "description": "One way regulatory sign",
       "aliasSignUrls": [
         "/signs/r6-1/#plan-cal-r10-r",
         "/signs/r6-1/#plan-r6-1-r",
