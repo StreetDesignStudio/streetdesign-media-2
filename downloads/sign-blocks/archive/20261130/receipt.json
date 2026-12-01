@@ -1,0 +1,24 @@
+{
+  "release": "static-sign-identity-20261130",
+  "records": [
+    {
+      "id": "official-r3-12-before-correction",
+      "member": "archive/official-r3-12-before-correction.dwg",
+      "file": "archive/20261130/official-r3-12-before-correction.dwg",
+      "bytes": 22628,
+      "sha256": "4105de3b336d8306a036f0fd1b48a713303dab5e9be81fa6b3fc06d5842462da",
+      "originalCode": "R3-12",
+      "actualFace": "R3-12e",
+      "note": "Original mislabeled native cell, retained byte for byte for history. Use the corrected active R3-12e file for this issued face."
+    },
+    {
+      "id": "standards-reference-before-correction",
+      "member": "archive/original-standards-reference.zip",
+      "file": "archive/20261130/CA-FHWA-SIGN-STANDARDS-REFERENCE-before-correction.zip",
+      "bytes": 174454,
+      "sha256": "9c6ff7c049dc2f24cc9ef058c56069147bc864a98c84d209d46ca8a2dd375b39",
+      "note": "Original reference archive retained byte for byte; corrected current copy fixes only R3-12, R3-12e and R6-1 source-face associations."
+    }
+  ],
+  "status": "Original superseded native files and references; excluded from current sign choices."
+}

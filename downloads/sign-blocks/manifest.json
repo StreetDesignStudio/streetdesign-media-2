@@ -6,7 +6,7 @@
   "individualFormat": "one sign block INSERT at 0,0 and one MTEXT sign code (ROMANS), face fitted to the cell",
   "master": "master.dwg",
   "bundle": "blocks.zip",
-  "masterSha256": "9d2754bced2be1873e08fc0dcec924ec2d4c7453b3c538104efc4d0908c01b91",
+  "masterSha256": "49c2e13a21df2f5d1980799b8ac692e6784d8b79f6ccca332f21d9676b238a5b",
   "records": [
     {
       "id": "fp-signs-fc",
@@ -27056,9 +27056,9 @@
       "sourceDrawing": "official-standard",
       "sourceHandle": "",
       "sourceKind": "current issued sign artwork",
-      "geometryFingerprint": "5abfdfca83293fcacc54e9fe28fa0b860d0ab28b0d1e9765315f4d2cc3abdbbe",
+      "geometryFingerprint": "28a6f0a062c36ff9ca3b3b7a87a6ceb2ab05103eb75b5562af2fafe29636449b",
       "geometryStatus": "current issued artwork",
-      "sourceUrl": "https://mutcd.fhwa.dot.gov/kno-shs_2024-release-status/pdf/2024_SHS_Releases_1-4-Regulatory_Warning_TTC_School_Signs.pdf#page=127",
+      "sourceUrl": "https://mutcd.fhwa.dot.gov/kno-shs_2024-release-status/pdf/2024_SHS_Releases_1-4-Regulatory_Warning_TTC_School_Signs.pdf#page=122",
       "referenceTitle": "FHWA SHS 2024, Releases 1-4",
       "aliases": [
         "R3-12"
@@ -27066,9 +27066,9 @@
       "historicalLegend": null,
       "sourceImage": null,
       "referenceAsset": "/signs/R3-12.svg",
-      "referenceSha256": "8dba98776a9c2ce287c158f63b4439b473193d1cd606951d395b5d85d2b8949a",
+      "referenceSha256": "dc06b088c56b5ef1f442de39f57b37f8a4630cfbea38f61fa92c9f40fed7988a",
       "observationIds": [],
-      "note": "Monochrome reconstruction of the publisher’s illustrated sign face. Variable legends follow the published example.",
+      "note": "Monochrome reconstruction of the FHWA p122 issued R3-12 face; nominal panel 30 × 42 inches. The former p127 face is separately labeled R3-12e.",
       "basepoint": [
         0,
         0,
@@ -27081,20 +27081,6 @@
           "sourceHandle": "",
           "space": "",
           "code": "R3-12"
-        },
-        {
-          "id": "fp-signs-757b",
-          "sourceDrawing": "fp-signs",
-          "sourceHandle": "757B",
-          "space": "Model",
-          "code": "R3-12"
-        },
-        {
-          "id": "mutcd-sheet-r3-12-106c6",
-          "sourceDrawing": "mutcd-standard-signs",
-          "sourceHandle": "106C6",
-          "space": "Model",
-          "code": "R3-12"
         }
       ],
       "sizeReference": {
@@ -27106,10 +27092,10 @@
         "section": "2G.06 2G.07"
       },
       "sizeCondition": "preferential-managed-lanes / Conventional Road Single Lane",
-      "sha256": "4105de3b336d8306a036f0fd1b48a713303dab5e9be81fa6b3fc06d5842462da",
-      "bytes": 22628,
-      "solidHatches": 19,
-      "entityCount": 19,
+      "sha256": "19a76fd93c724750f6af5a4fcb1be2bf14f17be5019b1b4c6debb7a253fdebc7",
+      "bytes": 18707,
+      "solidHatches": 16,
+      "entityCount": 16,
       "roundTrip": true,
       "nominalPanelInches": [
         30.0,
@@ -27117,9 +27103,8 @@
       ],
       "preview": "/figs/cad-blocks/official-r3-12.webp",
       "standaloneModelspace": true,
-      "sourceBlockSha256": "954758d103c57088b8e812f7cfeab1239c4d3011000f5f6b1445a3600443dbd7",
-      "previewBytes": 8716,
-      "previewSha256": "4389bde1ad4b9a2825f8d20a585d57ae425707fb0d672110db03971904878c8f",
+      "previewBytes": 6898,
+      "previewSha256": "e830e0af9dcabd60565051bd1b2c9df7ab0be4a393963588dbdb79e1a03eab74",
       "format": "table cell",
       "cell": [
         1.025,
@@ -27127,18 +27112,196 @@
       ],
       "insertionPoint": "lower-left cell corner",
       "codeText": "MTEXT ROMANS",
+      "sourceGeometrySha256": "28a6f0a062c36ff9ca3b3b7a87a6ceb2ab05103eb75b5562af2fafe29636449b",
+      "nativeIdentityCorrection": "static-sign-identity-20261130",
+      "roundTripProof": {
+        "readers": [
+          "LibreDWG",
+          "LibreCAD libdxfrw"
+        ],
+        "toleranceDrawingUnits": 0.001,
+        "insunits": 1,
+        "sourceDxfSha256": "c410cb8a2c565224cb4b8dd8a8eb27868d75a0afff1e30d95ba2c4c8c142ac1e"
+      },
+      "description": "HOV 2+ lane ahead",
+      "sourceLabels": [
+        "Issued sign reference"
+      ],
+      "supersedesNativeSha256": "4105de3b336d8306a036f0fd1b48a713303dab5e9be81fa6b3fc06d5842462da",
       "sizeTableUrl": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/camutcd-2026-all.pdf#page=709",
       "sourceLabel": "Issued sign reference",
-      "sourceLabels": [
-        "FP Signs library",
-        "Issued sign reference",
-        "MUTCD Standard Signs drawing library"
-      ],
       "calloutSources": [],
       "signUrl": "/signs/r3-12/",
       "recordUrl": "/signs/cad/#block-official-r3-12",
       "matchStatus": "From issued artwork",
-      "description": "Preferential Lane Ahead - High-Occupancy Vehicles (post-mounted) regulatory sign",
+      "aliasSignUrls": []
+    },
+    {
+      "id": "fp-signs-757b",
+      "code": "R3-12",
+      "blockName": "R3-12-HIST-FP",
+      "masterBlockName": "R3-12-HIST-FP",
+      "file": "individual/regulatory/size-unknown/R3-12-HIST-FP.dwg",
+      "width": 1.0,
+      "height": 1.4,
+      "sizeStatus": "Reference size unknown",
+      "sizeBasis": "Normalized to 1 inch face width; physical size unverified",
+      "sourceDrawing": "fp-signs",
+      "sourceHandle": "757B",
+      "sourceKind": "source-window",
+      "geometryFingerprint": "dd0dc5318ca48d7865a9100d9a7e0872f116ee25f47cc1219f9150d106de9b9a",
+      "geometryStatus": "documented historical source variant",
+      "sourceUrl": null,
+      "referenceTitle": null,
+      "aliases": [
+        "R3-12"
+      ],
+      "historicalLegend": "RESTRICTED LANE / diamond / ENDS",
+      "sourceImage": null,
+      "referenceAsset": null,
+      "referenceSha256": null,
+      "observationIds": [],
+      "note": "Historical source variant, not the current issued R3-12 or R3-12e face. Original source geometry retained; physical fabrication size is unverified.",
+      "basepoint": [
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        {
+          "id": "fp-signs-757b",
+          "sourceDrawing": "fp-signs",
+          "sourceHandle": "757B",
+          "space": "Model",
+          "code": "R3-12"
+        }
+      ],
+      "sizeReference": null,
+      "sizeCondition": null,
+      "sha256": "f87d9d0e7031fe07998bda5c177c42bfd57075b33ff4de8d104426488cc4812e",
+      "bytes": 21346,
+      "solidHatches": 20,
+      "entityCount": 56,
+      "roundTrip": true,
+      "currentArtworkId": null,
+      "preview": "/figs/cad-blocks/fp-signs-757b.webp",
+      "standaloneModelspace": true,
+      "sourceBlockSha256": "1d9d6ace56908593a35b7967bb8c6ef5005d6d1828fb717a31fb7fb828d08900",
+      "previewBytes": 6206,
+      "previewSha256": "aefac15c29b138bb57cb90f9e2ba03dabba64d9c386d26722922501374323ae2",
+      "sourceBlockName": "R3-12 [FP sign library 2]",
+      "format": "table cell",
+      "cell": [
+        1.025,
+        1.2
+      ],
+      "insertionPoint": "lower-left cell corner",
+      "codeText": "MTEXT ROMANS",
+      "sourceGeometrySha256": "8ae4f7752959e7657271cd5dc1b37d357c54b98966b0dd053e8512707af8c368",
+      "nativeIdentityCorrection": "static-sign-identity-20261130",
+      "roundTripProof": {
+        "readers": [
+          "LibreDWG",
+          "LibreCAD libdxfrw"
+        ],
+        "toleranceDrawingUnits": 0.001,
+        "insunits": 1,
+        "sourceDxfSha256": "0b150f2bdb9feea12b6f3f66e5155cb5bfe5ef8e33990c400065cdaa179d3879"
+      },
+      "description": "Historical restricted-lane ENDS sign (FP library)",
+      "variantLabel": "Historical ENDS face · FP library",
+      "sourceLabel": "FP Signs library",
+      "sourceLabels": [
+        "FP Signs library"
+      ],
+      "calloutSources": [],
+      "signUrl": "/signs/r3-12/",
+      "recordUrl": "/signs/cad/#block-fp-signs-757b",
+      "matchStatus": "Documented source variant",
+      "aliasSignUrls": []
+    },
+    {
+      "id": "mutcd-sheet-r3-12-106c6",
+      "code": "R3-12",
+      "blockName": "R3-12-HIST-MUTCD",
+      "masterBlockName": "R3-12-HIST-MUTCD",
+      "file": "individual/regulatory/size-unknown/R3-12-HIST-MUTCD.dwg",
+      "width": 1.0,
+      "height": 1.4,
+      "sizeStatus": "Reference size unknown",
+      "sizeBasis": "Normalized to 1 inch face width; physical size unverified",
+      "sourceDrawing": "mutcd-standard-signs",
+      "sourceHandle": "106C6",
+      "sourceKind": "source-window",
+      "geometryFingerprint": "bb5cef3a9900ee9a718fc9b39057740c55bc67f165525b28a7c99b8b61a0a973",
+      "geometryStatus": "documented historical source variant",
+      "sourceUrl": null,
+      "referenceTitle": null,
+      "aliases": [
+        "R3-12"
+      ],
+      "historicalLegend": "RESTRICTED LANE / diamond / ENDS",
+      "sourceImage": null,
+      "referenceAsset": null,
+      "referenceSha256": null,
+      "observationIds": [],
+      "note": "Historical source variant, not the current issued R3-12 or R3-12e face. Original source geometry retained; physical fabrication size is unverified.",
+      "basepoint": [
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        {
+          "id": "mutcd-sheet-r3-12-106c6",
+          "sourceDrawing": "mutcd-standard-signs",
+          "sourceHandle": "106C6",
+          "space": "Model",
+          "code": "R3-12"
+        }
+      ],
+      "sizeReference": null,
+      "sizeCondition": null,
+      "sha256": "2dd359810cd06419f945458f79056a7b6352940f7631664bceddc5e2444f7d46",
+      "bytes": 21280,
+      "solidHatches": 20,
+      "entityCount": 46,
+      "roundTrip": true,
+      "currentArtworkId": null,
+      "preview": "/figs/cad-blocks/mutcd-sheet-r3-12-106c6.webp",
+      "standaloneModelspace": true,
+      "sourceBlockSha256": "7099ca4951d8f466dda2ed8fd60c6f5db9360398bf504e61ac3660c1de56a643",
+      "previewBytes": 5682,
+      "previewSha256": "74f69f57799c6b954409db06001b074699ab03fa631a06e37c551e4c1b8a12ac",
+      "sourceBlockName": "R3-12 [MUTCD CAD library 3]",
+      "format": "table cell",
+      "cell": [
+        1.025,
+        1.2
+      ],
+      "insertionPoint": "lower-left cell corner",
+      "codeText": "MTEXT ROMANS",
+      "sourceGeometrySha256": "325a449f14f6f88ff7ceff0d0a751600441ffc97a99aa931e522b6fe0ac075f0",
+      "nativeIdentityCorrection": "static-sign-identity-20261130",
+      "roundTripProof": {
+        "readers": [
+          "LibreDWG",
+          "LibreCAD libdxfrw"
+        ],
+        "toleranceDrawingUnits": 0.001,
+        "insunits": 1,
+        "sourceDxfSha256": "697962a8e7321ebfd9faae36e7dfc95fbec77643bb2a1eece12e08c4b78972fd"
+      },
+      "description": "Historical restricted-lane ENDS sign (MUTCD drawing library)",
+      "variantLabel": "Historical ENDS face · MUTCD drawing library",
+      "sourceLabel": "MUTCD Standard Signs drawing library",
+      "sourceLabels": [
+        "MUTCD Standard Signs drawing library"
+      ],
+      "calloutSources": [],
+      "signUrl": "/signs/r3-12/",
+      "recordUrl": "/signs/cad/#block-mutcd-sheet-r3-12-106c6",
+      "matchStatus": "Documented source variant",
       "aliasSignUrls": []
     },
     {
@@ -34039,10 +34202,10 @@
       ],
       "historicalLegend": null,
       "sourceImage": null,
-      "referenceAsset": "/signs/R6-1__Sheet_1_of_2.svg",
+      "referenceAsset": "/signs/R6-1__Sheet_2_of_2.svg",
       "referenceSha256": "96d67b86afbb304f3282f37ffec88d9ad1c4ec24c19c4d2a5d4245013c8bbaa7",
       "observationIds": [],
-      "note": "Monochrome reconstruction of the publisher’s illustrated sign face. Variable legends follow the published example.",
+      "note": "Left-arrow R6-1 face from FHWA p242 (Sheet 2 of 2). Native geometry and file bytes are unchanged.",
       "basepoint": [
         0,
         0,
@@ -34097,6 +34260,10 @@
       ],
       "insertionPoint": "lower-left cell corner",
       "codeText": "MTEXT ROMANS",
+      "description": "One way sign (left arrow)",
+      "variantLabel": "Left arrow · issued layout",
+      "direction": "left",
+      "nativeIdentityCorrection": "static-sign-identity-20261130",
       "sizeTableUrl": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/camutcd-2026-all.pdf#page=290",
       "sourceLabel": "Issued sign reference",
       "sourceLabels": [
@@ -34108,7 +34275,6 @@
       "signUrl": "/signs/r6-1/",
       "recordUrl": "/signs/cad/#block-official-r6-1",
       "matchStatus": "From issued artwork",
-      "description": "One way regulatory sign",
       "aliasSignUrls": []
     },
     {
@@ -78618,14 +78784,114 @@
       "matchStatus": "From issued artwork",
       "description": "Thru traffic merge left warning sign",
       "aliasSignUrls": []
+    },
+    {
+      "id": "official-r3-12e",
+      "code": "R3-12e",
+      "blockName": "R3-12E",
+      "masterBlockName": "R3-12E",
+      "file": "individual/regulatory/R3-12E.dwg",
+      "width": 30.0,
+      "height": 42.0,
+      "sizeStatus": "published reference size",
+      "sizeBasis": "width-height",
+      "sourceDrawing": "official-standard",
+      "sourceHandle": "",
+      "sourceKind": "current issued sign artwork",
+      "geometryFingerprint": "5abfdfca83293fcacc54e9fe28fa0b860d0ab28b0d1e9765315f4d2cc3abdbbe",
+      "geometryStatus": "current issued artwork",
+      "sourceUrl": "https://mutcd.fhwa.dot.gov/kno-shs_2024-release-status/pdf/2024_SHS_Releases_1-4-Regulatory_Warning_TTC_School_Signs.pdf#page=127",
+      "referenceTitle": "FHWA SHS 2024, Releases 1-4",
+      "aliases": [
+        "R3-12e"
+      ],
+      "historicalLegend": null,
+      "sourceImage": null,
+      "referenceAsset": "/signs/R3-12e.svg",
+      "referenceSha256": "8dba98776a9c2ce287c158f63b4439b473193d1cd606951d395b5d85d2b8949a",
+      "observationIds": [],
+      "note": "The unchanged p127 issued face formerly carried the R3-12 label. Reissued as R3-12e with corrected native block and caption labels; original source geometry is preserved exactly.",
+      "basepoint": [
+        0,
+        0,
+        0
+      ],
+      "observations": [
+        {
+          "id": "official-r3-12e",
+          "sourceDrawing": "official-standard",
+          "sourceHandle": "",
+          "space": "",
+          "code": "R3-12e"
+        }
+      ],
+      "sizeReference": {
+        "publisher": "Caltrans",
+        "table": "2G-1",
+        "page": 709,
+        "url": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/camutcd-2026-all.pdf#page=709",
+        "designation": "R3-12, 12a, 12b, 12c, 12d, 12e",
+        "section": "2G.06 2G.07"
+      },
+      "sizeCondition": "preferential-managed-lanes / Conventional Road Single Lane",
+      "sha256": "f455625cc65f3736c950d7bdbead9c02b61c6b01ba3695559996689c9c9b320e",
+      "bytes": 22631,
+      "solidHatches": 19,
+      "entityCount": 19,
+      "roundTrip": true,
+      "nominalPanelInches": [
+        30.0,
+        42.0
+      ],
+      "preview": "/figs/cad-blocks/official-r3-12e.webp",
+      "standaloneModelspace": true,
+      "sourceBlockSha256": "954758d103c57088b8e812f7cfeab1239c4d3011000f5f6b1445a3600443dbd7",
+      "previewBytes": 8716,
+      "previewSha256": "4389bde1ad4b9a2825f8d20a585d57ae425707fb0d672110db03971904878c8f",
+      "format": "table cell",
+      "cell": [
+        1.025,
+        1.2
+      ],
+      "insertionPoint": "lower-left cell corner",
+      "codeText": "MTEXT ROMANS",
+      "sizeTableUrl": "https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/camutcd-2026-all.pdf#page=709",
+      "sourceLabel": "Issued sign reference",
+      "sourceLabels": [
+        "Issued sign reference"
+      ],
+      "calloutSources": [],
+      "signUrl": "/signs/r3-12e/",
+      "recordUrl": "/signs/cad/#block-official-r3-12e",
+      "matchStatus": "From issued artwork",
+      "description": "Left lane HOV 2+ only, 1/2 mile",
+      "aliasSignUrls": [],
+      "sourceGeometrySha256": "2c63abb2af327614813ab24e5ba43800f364d9cbcbf00568295794a1a7838f9d",
+      "nativeIdentityCorrection": "static-sign-identity-20261130",
+      "roundTripProof": {
+        "readers": [
+          "LibreDWG",
+          "LibreCAD libdxfrw"
+        ],
+        "toleranceDrawingUnits": 0.001,
+        "insunits": 1,
+        "sourceDxfSha256": "2278eccc13cbb9bf4cae2688220c38da7c729d1b42f9574585095212fde3f05b"
+      },
+      "originalNativeRecord": {
+        "id": "official-r3-12",
+        "code": "R3-12",
+        "file": "individual/regulatory/R3-12.dwg",
+        "sha256": "4105de3b336d8306a036f0fd1b48a713303dab5e9be81fa6b3fc06d5842462da",
+        "sourceArchiveSha256": "ebf7bbcfd6aa88653c61e699813b5ac483bf3f68f710a494bbda30c587074c0d"
+      }
     }
   ],
   "unresolved": [],
-  "masterBytes": 19484618,
+  "masterBytes": 19530948,
   "standardReference": {
     "file": "CA-FHWA-SIGN-STANDARDS-REFERENCE.zip",
-    "bytes": 174454,
-    "sha256": "9c6ff7c049dc2f24cc9ef058c56069147bc864a98c84d209d46ca8a2dd375b39"
+    "bytes": 193027,
+    "sha256": "b386284503a3279d20344c1bfd4c480d54f705998bc9f098a247e10a955f0e8c"
   },
   "cell": {
     "units": "inches on the plotted sheet",
@@ -78671,6 +78937,7 @@
       "MLEADERSTYLE"
     ]
   },
-  "bundleBytes": 19227562,
-  "bundleSha256": "7bcbdad96085fd8e43042ccce24de1d2cb1c5c1ca77cee2fe0339a1bd1f1ecc9"
+  "nativeIdentityCorrection": "static-sign-identity-20261130",
+  "bundleBytes": 19308845,
+  "bundleSha256": "d13c1a11246d0314c67842c9b5687716e1bd0d6469120b058fde872e2ba19b78"
 }
