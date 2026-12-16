@@ -6,7 +6,7 @@
   "individualFormat": "one sign block INSERT at 0,0 and one MTEXT sign code (ROMANS), face fitted to the cell",
   "master": "master.dwg",
   "bundle": "blocks.zip",
-  "masterSha256": "49c2e13a21df2f5d1980799b8ac692e6784d8b79f6ccca332f21d9676b238a5b",
+  "masterSha256": "13a43d0ad03931ac4846fc17c6f46e4d572eff9217a6ff992604672f22f5a6ca",
   "records": [
     {
       "id": "fp-signs-fc",
@@ -78887,7 +78887,7 @@
     }
   ],
   "unresolved": [],
-  "masterBytes": 19530948,
+  "masterBytes": 35730691,
   "standardReference": {
     "file": "CA-FHWA-SIGN-STANDARDS-REFERENCE.zip",
     "bytes": 193027,
@@ -78938,6 +78938,6 @@
     ]
   },
   "nativeIdentityCorrection": "static-sign-identity-20261130",
-  "bundleBytes": 19308845,
-  "bundleSha256": "d13c1a11246d0314c67842c9b5687716e1bd0d6469120b058fde872e2ba19b78"
+  "bundleBytes": 19308846,
+  "bundleSha256": "c29148712ee98174de159273a84cadcf0e8718e4528f092c5f2b319c2dae0821"
 }
